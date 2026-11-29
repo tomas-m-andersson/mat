@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-11-29T18:30:39.772Z",
+  "uppdaterad": "2026-11-29T18:31:21.530Z",
   "vecka": [
     "Tjockpannkaka med bacon",
     "Köttbullar med potatismos och gräddsås",
@@ -196,81 +196,36 @@
     ]
   },
   "inkop": {
-    "egna": [
-      {
-        "id": "emwxg2p85nhf8",
-        "text": "Smörgåsskinka"
-      },
-      {
-        "id": "emwxh9fw50cd2",
-        "text": "Rostad lök"
-      },
-      {
-        "id": "emwxhmmcd6rhu",
-        "text": "Skinka"
-      },
-      {
-        "id": "emwxhmpkc3r3d",
-        "text": "1 Klosax"
-      },
-      {
-        "id": "emwxhmrh560sx",
-        "text": "Spade"
-      },
-      {
-        "id": "emwxhmw35zyks",
-        "text": "Pepparkaksdeg"
-      },
-      {
-        "id": "emwxhmxd0f1n8",
-        "text": "Smör"
-      },
-      {
-        "id": "emwzk5201ae4f",
-        "text": "Skagenröra"
-      },
-      {
-        "id": "emwzk57wwtc9j",
-        "text": "Vispgrädde"
-      },
-      {
-        "id": "emwzk5aadc8lz",
-        "text": "Ägg"
-      },
-      {
-        "id": "emwzk5fbg43p8",
-        "text": "Röd lök"
-      },
-      {
-        "id": "emwzk5imw7gc5",
-        "text": "Citron"
-      },
-      {
-        "id": "emwzk5qwwr9td",
-        "text": "Mjölk"
-      },
-      {
-        "id": "emwzk6vjih9ix",
-        "text": "Hårspray"
-      }
-    ],
+    "egna": [],
     "andrad": {},
     "borta": [
+      "|1-2 pizzakit",
+      "pkt|bacon",
+      "|buljongtärning",
+      "|citron",
       "v|crème fraiche",
       "m|falukorv",
       "|gul lök",
       "|ketchup",
+      "|korv",
+      "|korvbröd",
       "pkt|krossade tomater",
+      "|köttbullar",
+      "m|köttfärs",
+      "m|laxfilé",
       "|lingonsylt",
       "v|matlagningsgrädde",
       "v|mjölk",
+      "|pasta eller ris",
       "m|potatis",
-      "v|ris",
-      "m|smör",
+      "m|potatis eller pulvermos",
+      "m|riven ost",
+      "|rostad lök",
+      "|senap",
       "msk|smör",
-      "|sylt",
+      "m|strimlad skinka",
+      "v|ströbröd",
       "v|vetemjöl",
-      "v|vispgrädde",
       "|ägg"
     ],
     "ordning": []
