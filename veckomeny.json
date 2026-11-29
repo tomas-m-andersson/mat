@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-11-29T18:29:59.071Z",
+  "uppdaterad": "2026-11-29T18:30:09.881Z",
   "vecka": [
     "Tjockpannkaka med bacon",
     "Köttbullar med potatismos och gräddsås",
@@ -8,7 +8,7 @@
     "Lax med potatis",
     "Pannbiff med potatis och stekt lök",
     "Hemgjord pizza",
-    "Köttfärslimpa med potatis och sås"
+    "Korv med bröd"
   ],
   "las": [
     false,
@@ -17,7 +17,7 @@
     false,
     false,
     false,
-    false
+    true
   ],
   "ratter": {
     "vardag": [
