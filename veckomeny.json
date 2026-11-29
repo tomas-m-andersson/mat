@@ -1,23 +1,23 @@
 {
   "format": 1,
-  "uppdaterad": "2026-11-27T22:34:37.748Z",
+  "uppdaterad": "2026-11-29T18:26:14.609Z",
   "vecka": [
     "Köttfärssås med spaghetti",
     "Chicken nuggets med pommes eller ris",
-    "Falukorv med makaroner/stuvade makaroner",
     "Köttbullar med potatismos och gräddsås",
+    "Falukorv med makaroner/stuvade makaroner",
     "Tacos",
     "Våfflor",
     "Pannbiff med potatis och stekt lök"
   ],
   "las": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
   ],
   "ratter": {
     "vardag": [
