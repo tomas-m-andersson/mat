@@ -1,9 +1,9 @@
 {
   "format": 1,
-  "uppdaterad": "2026-11-29T18:26:19.465Z",
+  "uppdaterad": "2026-11-29T18:26:31.176Z",
   "vecka": [
     "Korvstroganoff med pasta eller ris",
-    "Kyckling med currysås och ris",
+    "Köttbullar med potatismos och gräddsås",
     "Tjockpannkaka med bacon",
     "Lax med potatis",
     "Plättar",
@@ -12,7 +12,7 @@
   ],
   "las": [
     false,
-    true,
+    false,
     false,
     false,
     false,
