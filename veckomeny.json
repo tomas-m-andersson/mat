@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-11-29T18:31:21.530Z",
+  "uppdaterad": "2026-11-29T18:32:30.179Z",
   "vecka": [
     "Tjockpannkaka med bacon",
     "Köttbullar med potatismos och gräddsås",
@@ -196,7 +196,44 @@
     ]
   },
   "inkop": {
-    "egna": [],
+    "egna": [
+      {
+        "id": "emx26f7eovac7",
+        "text": "1-2 pizzakit"
+      },
+      {
+        "id": "emx26f7eovh01",
+        "text": "2 dl crème fraiche"
+      },
+      {
+        "id": "emx26f7eod88v",
+        "text": "10 korv"
+      },
+      {
+        "id": "emx26f7eohsjy",
+        "text": "10 korvbröd"
+      },
+      {
+        "id": "emx26f7eo4bnn",
+        "text": "Köttbullar"
+      },
+      {
+        "id": "emx26f7eoofe3",
+        "text": "500 g köttfärs"
+      },
+      {
+        "id": "emx26f7eo3v6y",
+        "text": "9 dl mjölk"
+      },
+      {
+        "id": "emx26f7eo97hs",
+        "text": "250 g riven ost"
+      },
+      {
+        "id": "emx26f7eoa4iq",
+        "text": "180 g strimlad skinka"
+      }
+    ],
     "andrad": {},
     "borta": [
       "|1-2 pizzakit",
