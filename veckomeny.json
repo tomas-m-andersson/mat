@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-11-30T14:11:17.265Z",
+  "uppdaterad": "2026-11-30T18:36:39.639Z",
   "vecka": [
     "Tjockpannkaka med bacon",
     "Köttbullar med potatismos och gräddsås",
@@ -196,52 +196,7 @@
     ]
   },
   "inkop": {
-    "egna": [
-      {
-        "id": "emx26f7eovac7",
-        "text": "1-2 pizzakit"
-      },
-      {
-        "id": "emx26f7eovh01",
-        "text": "2 dl crème fraiche"
-      },
-      {
-        "id": "emx26f7eod88v",
-        "text": "10 korv"
-      },
-      {
-        "id": "emx26f7eohsjy",
-        "text": "10 korvbröd"
-      },
-      {
-        "id": "emx26f7eo4bnn",
-        "text": "Köttbullar"
-      },
-      {
-        "id": "emx26f7eoofe3",
-        "text": "500 g köttfärs"
-      },
-      {
-        "id": "emx26f7eo3v6y",
-        "text": "mjölk"
-      },
-      {
-        "id": "emx26f7eo97hs",
-        "text": "250 g riven ost"
-      },
-      {
-        "id": "emx26f7eoa4iq",
-        "text": "180 g strimlad skinka"
-      },
-      {
-        "id": "emx2tha8u6wr8",
-        "text": "Mjukbröd"
-      },
-      {
-        "id": "emx2thgb50467",
-        "text": "Leverpastej"
-      }
-    ],
+    "egna": [],
     "andrad": {},
     "borta": [
       "|1-2 pizzakit",
@@ -273,18 +228,6 @@
       "v|vetemjöl",
       "|ägg"
     ],
-    "ordning": [
-      "emx26f7eovh01",
-      "emx26f7eo4bnn",
-      "emx26f7eo3v6y",
-      "emx2tha8u6wr8",
-      "emx26f7eo97hs",
-      "emx2thgb50467",
-      "emx26f7eovac7",
-      "emx26f7eod88v",
-      "emx26f7eohsjy",
-      "emx26f7eoofe3",
-      "emx26f7eoa4iq"
-    ]
+    "ordning": []
   }
 }
