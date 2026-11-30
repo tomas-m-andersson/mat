@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-11-30T05:17:49.867Z",
+  "uppdaterad": "2026-11-30T05:17:58.348Z",
   "vecka": [
     "Tjockpannkaka med bacon",
     "Köttbullar med potatismos och gräddsås",
@@ -232,6 +232,10 @@
       {
         "id": "emx26f7eoa4iq",
         "text": "180 g strimlad skinka"
+      },
+      {
+        "id": "emx2tha8u6wr8",
+        "text": "Mjukbröd"
       }
     ],
     "andrad": {},
