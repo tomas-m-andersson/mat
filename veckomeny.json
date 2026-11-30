@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-11-30T18:36:39.639Z",
+  "uppdaterad": "2026-11-30T18:36:55.150Z",
   "vecka": [
     "Tjockpannkaka med bacon",
     "Köttbullar med potatismos och gräddsås",
@@ -196,7 +196,12 @@
     ]
   },
   "inkop": {
-    "egna": [],
+    "egna": [
+      {
+        "id": "emx3m0qip88ue",
+        "text": "Ljus till ljusstake"
+      }
+    ],
     "andrad": {},
     "borta": [
       "|1-2 pizzakit",
