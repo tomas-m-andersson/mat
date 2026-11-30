@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-11-30T05:17:58.348Z",
+  "uppdaterad": "2026-11-30T05:18:05.128Z",
   "vecka": [
     "Tjockpannkaka med bacon",
     "Köttbullar med potatismos och gräddsås",
@@ -236,6 +236,10 @@
       {
         "id": "emx2tha8u6wr8",
         "text": "Mjukbröd"
+      },
+      {
+        "id": "emx2thgb50467",
+        "text": "Leverpastej"
       }
     ],
     "andrad": {},
