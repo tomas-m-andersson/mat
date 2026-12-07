@@ -1,8 +1,8 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-07T18:21:01.241Z",
+  "uppdaterad": "2026-12-07T18:21:12.561Z",
   "vecka": [
-    "Potatisbullar med bacon",
+    "Rester",
     "Köttbullar med potatismos och gräddsås",
     "Blodpudding med bacon och stekt ägg",
     "Korvstroganoff med pasta eller ris",
@@ -11,7 +11,7 @@
     "Lax med potatis"
   ],
   "las": [
-    false,
+    true,
     false,
     false,
     false,
