@@ -1,14 +1,14 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-07T18:21:12.561Z",
+  "uppdaterad": "2026-12-07T18:21:27.985Z",
   "vecka": [
     "Rester",
-    "Köttbullar med potatismos och gräddsås",
-    "Blodpudding med bacon och stekt ägg",
+    "Tjockpannkaka med bacon",
+    "Pasta med skinksås",
     "Korvstroganoff med pasta eller ris",
-    "Plättar",
-    "Pannkakor",
-    "Lax med potatis"
+    "Hamburgare",
+    "Lax med potatis",
+    "Pannbiff med potatis och stekt lök"
   ],
   "las": [
     true,
@@ -203,23 +203,9 @@
     "egna": [],
     "andrad": {},
     "borta": [
-      "|buljongtärning",
-      "|citron",
       "v|crème fraiche",
-      "m|falukorv",
-      "|gul lök",
-      "|ketchup",
-      "pkt|krossade tomater",
-      "|köttbullar",
-      "m|laxfilé",
-      "|lingonsylt",
-      "v|matlagningsgrädde",
       "v|mjölk",
-      "|pasta eller ris",
-      "m|potatis",
-      "m|potatis eller pulvermos",
       "msk|smör",
-      "v|vetemjöl",
       "|ägg"
     ],
     "ordning": []
