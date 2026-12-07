@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-07T18:21:40.171Z",
+  "uppdaterad": "2026-12-07T18:22:11.911Z",
   "vecka": [
     "Rester",
     "Rester",
     "Pasta med skinksås",
-    "Tjockpannkaka med bacon",
+    "Rester",
     "Hamburgare",
     "Lax med potatis",
     "Pannbiff med potatis och stekt lök"
@@ -13,8 +13,8 @@
   "las": [
     true,
     true,
-    false,
-    false,
+    true,
+    true,
     false,
     false,
     false
