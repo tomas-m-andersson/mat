@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-07T18:26:48.316Z",
+  "uppdaterad": "2026-12-07T18:28:59.406Z",
   "vecka": [
     "Rester",
     "Rester",
@@ -200,7 +200,48 @@
     ]
   },
   "inkop": {
-    "egna": [],
+    "egna": [
+      {
+        "id": "emxdlti21qcty",
+        "text": "2 dl crème fraiche"
+      },
+      {
+        "id": "emxdlti225apz",
+        "text": "600 g kycklingnuggets"
+      },
+      {
+        "id": "emxdlti22v1ui",
+        "text": "500 g köttfärs"
+      },
+      {
+        "id": "emxdlti22gqjo",
+        "text": "2 dl matlagningsgrädde"
+      },
+      {
+        "id": "emxdlti22qhny",
+        "text": "800 g pommes frites"
+      },
+      {
+        "id": "emxdlti22yf4f",
+        "text": "250 g riven ost"
+      },
+      {
+        "id": "emxdlti22jzml",
+        "text": "1 burk salsa"
+      },
+      {
+        "id": "emxdlti22eajx",
+        "text": "180 g strimlad skinka"
+      },
+      {
+        "id": "emxdlti22gx3t",
+        "text": "sylt"
+      },
+      {
+        "id": "emxdlti22gfed",
+        "text": "2 dl vispgrädde"
+      }
+    ],
     "andrad": {},
     "borta": [
       "v|crème fraiche",
