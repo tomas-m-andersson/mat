@@ -1,9 +1,9 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-07T18:21:34.946Z",
+  "uppdaterad": "2026-12-07T18:21:40.171Z",
   "vecka": [
     "Rester",
-    "Korvstroganoff med pasta eller ris",
+    "Rester",
     "Pasta med skinksås",
     "Tjockpannkaka med bacon",
     "Hamburgare",
@@ -12,7 +12,7 @@
   ],
   "las": [
     true,
-    false,
+    true,
     false,
     false,
     false,
