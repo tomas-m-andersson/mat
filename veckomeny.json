@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-07T18:25:44.834Z",
+  "uppdaterad": "2026-12-07T18:26:48.316Z",
   "vecka": [
     "Rester",
     "Rester",
@@ -16,8 +16,8 @@
     true,
     true,
     true,
-    false,
-    false
+    true,
+    true
   ],
   "ratter": {
     "vardag": [
