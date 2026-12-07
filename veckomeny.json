@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-07T18:28:59.406Z",
+  "uppdaterad": "2026-12-07T18:29:06.130Z",
   "vecka": [
     "Rester",
     "Rester",
@@ -240,6 +240,10 @@
       {
         "id": "emxdlti22gfed",
         "text": "2 dl vispgrädde"
+      },
+      {
+        "id": "emxdltn9gzpk2",
+        "text": "Mjölk"
       }
     ],
     "andrad": {},
