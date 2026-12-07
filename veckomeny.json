@@ -1,23 +1,23 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-07T11:26:58.411Z",
+  "uppdaterad": "2026-12-07T18:21:01.241Z",
   "vecka": [
-    "Tjockpannkaka med bacon",
+    "Potatisbullar med bacon",
     "Köttbullar med potatismos och gräddsås",
+    "Blodpudding med bacon och stekt ägg",
     "Korvstroganoff med pasta eller ris",
-    "Lax med potatis",
-    "Pannbiff med potatis och stekt lök",
-    "Hemgjord pizza",
-    "Korv med bröd"
+    "Plättar",
+    "Pannkakor",
+    "Lax med potatis"
   ],
   "las": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
   ],
   "ratter": {
     "vardag": [
@@ -203,19 +203,14 @@
     "egna": [],
     "andrad": {},
     "borta": [
-      "|1-2 pizzakit",
-      "pkt|bacon",
       "|buljongtärning",
       "|citron",
       "v|crème fraiche",
       "m|falukorv",
       "|gul lök",
       "|ketchup",
-      "|korv",
-      "|korvbröd",
       "pkt|krossade tomater",
       "|köttbullar",
-      "m|köttfärs",
       "m|laxfilé",
       "|lingonsylt",
       "v|matlagningsgrädde",
@@ -223,12 +218,7 @@
       "|pasta eller ris",
       "m|potatis",
       "m|potatis eller pulvermos",
-      "m|riven ost",
-      "|rostad lök",
-      "|senap",
       "msk|smör",
-      "m|strimlad skinka",
-      "v|ströbröd",
       "v|vetemjöl",
       "|ägg"
     ],
