@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-07T18:29:06.130Z",
+  "uppdaterad": "2026-12-07T18:32:13.651Z",
   "vecka": [
     "Rester",
     "Rester",
@@ -244,6 +244,10 @@
       {
         "id": "emxdltn9gzpk2",
         "text": "Mjölk"
+      },
+      {
+        "id": "emxdlxno6lkni",
+        "text": "Smörgåsskinka"
       }
     ],
     "andrad": {},
