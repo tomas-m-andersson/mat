@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-11T11:20:03.034Z",
+  "uppdaterad": "2026-12-11T12:03:10.040Z",
   "vecka": [
     "Rester",
     "Rester",
@@ -204,6 +204,10 @@
       {
         "id": "emxiw9adp762r",
         "text": "Kattsand"
+      },
+      {
+        "id": "emxixsqp7w0ae",
+        "text": "Gurka"
       }
     ],
     "andrad": {},
