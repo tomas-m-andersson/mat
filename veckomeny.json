@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-12T15:24:29.398Z",
+  "uppdaterad": "2026-12-12T15:24:34.437Z",
   "vecka": [
     "Rester",
     "Rester",
@@ -200,7 +200,12 @@
     ]
   },
   "inkop": {
-    "egna": [],
+    "egna": [
+      {
+        "id": "emxkkfkxfxugj",
+        "text": "Kattmat"
+      }
+    ],
     "andrad": {},
     "borta": [
       "v|crème fraiche",
