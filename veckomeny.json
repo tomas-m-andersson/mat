@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-12T16:44:25.415Z",
+  "uppdaterad": "2026-12-12T16:46:36.414Z",
   "vecka": [
     "Rester",
     "Rester",
@@ -212,6 +212,10 @@
       {
         "id": "emxknaar74ye9",
         "text": "Havredryck"
+      },
+      {
+        "id": "emxknd49rt9sn",
+        "text": "Alvedon barn"
       }
     ],
     "andrad": {},
