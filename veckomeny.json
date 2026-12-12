@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-11T12:03:10.040Z",
+  "uppdaterad": "2026-12-12T15:24:29.398Z",
   "vecka": [
     "Rester",
     "Rester",
@@ -200,16 +200,7 @@
     ]
   },
   "inkop": {
-    "egna": [
-      {
-        "id": "emxiw9adp762r",
-        "text": "Kattsand"
-      },
-      {
-        "id": "emxixsqp7w0ae",
-        "text": "Gurka"
-      }
-    ],
+    "egna": [],
     "andrad": {},
     "borta": [
       "v|crème fraiche",
