@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-12T15:24:34.437Z",
+  "uppdaterad": "2026-12-12T15:24:39.344Z",
   "vecka": [
     "Rester",
     "Rester",
@@ -204,6 +204,10 @@
       {
         "id": "emxkkfkxfxugj",
         "text": "Kattmat"
+      },
+      {
+        "id": "emxkkfqgph82s",
+        "text": "Yes handdiskmedel"
       }
     ],
     "andrad": {},
