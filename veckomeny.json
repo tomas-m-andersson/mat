@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-13T18:27:12.129Z",
+  "uppdaterad": "2026-12-13T18:27:19.711Z",
   "vecka": [
     "Rester",
     "Rester",
@@ -204,6 +204,10 @@
       {
         "id": "emxm6ebccin75",
         "text": "Små kuvert"
+      },
+      {
+        "id": "emxm6eh6jxia4",
+        "text": "Alvedon barn"
       }
     ],
     "andrad": {},
