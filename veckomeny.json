@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-13T18:53:13.898Z",
+  "uppdaterad": "2026-12-13T18:53:36.603Z",
   "vecka": [
     "Potatisbullar med bacon",
     "Fiskpinnar med potatis/potatismos",
@@ -11,13 +11,13 @@
     "Pannkakor"
   ],
   "las": [
-    false,
-    false,
-    false,
-    false,
-    false,
-    false,
-    false
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
   ],
   "ratter": {
     "vardag": [
