@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-13T13:06:40.416Z",
+  "uppdaterad": "2026-12-13T18:26:55.564Z",
   "vecka": [
     "Rester",
     "Rester",
@@ -200,24 +200,7 @@
     ]
   },
   "inkop": {
-    "egna": [
-      {
-        "id": "emxkkfkxfxugj",
-        "text": "Kattmat burkar"
-      },
-      {
-        "id": "emxkkfqgph82s",
-        "text": "Yes handdiskmedel"
-      },
-      {
-        "id": "emxknaar74ye9",
-        "text": "Havredryck"
-      },
-      {
-        "id": "emxknd49rt9sn",
-        "text": "Alvedon barn"
-      }
-    ],
+    "egna": [],
     "andrad": {},
     "borta": [
       "v|crème fraiche",
