@@ -1274,7 +1274,7 @@ window.RECEPT_DATA = {
       "titel": "Raggmunk med fläsk",
       "kategori": "Middag",
       "portioner": 4,
-      "tid": "30",
+      "tid": "",
       "favorit": false,
       "ingredienser": [
         "800g mjölig potatis",
