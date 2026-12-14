@@ -1268,6 +1268,29 @@ window.RECEPT_DATA = {
         "Låt stå och jästa med lock i 1-2 timmar."
       ],
       "anteckning": ""
+    },
+    {
+      "id": "18b05e9d-2e3f-4705-8a14-8cbede4094e3",
+      "titel": "Raggmunk med fläsk",
+      "kategori": "Middag",
+      "portioner": 4,
+      "tid": "30",
+      "favorit": false,
+      "ingredienser": [
+        "800g mjölig potatis",
+        "4 dl mjölk",
+        "1 tsk salt",
+        "1 ägg",
+        "Smör att steka i",
+        "400g Rimmat sidfläsk"
+      ],
+      "steg": [
+        "Vispa ihop lite av mjölken med salt och mjöl till en jämn smet. Vispa ner resten av mjölken samt ägget.",
+        "Skala potatisen och riv den grovt direkt ner i smeten. Smält lite smör i en stekpanna så att det blir ljusgult.",
+        "Klicka och bred ut smeten i stekpannan. Beräkna ca 2 dl smet per raggmunk. Stek raggmunkarna några min på varje sida så att de blir gyllenbruna.",
+        "Stek fläsket i lite smör i stekpannan."
+      ],
+      "anteckning": "Servera raggmunken med fläsket och lingonsylt och keso"
     }
   ],
   "tema": "dark",
