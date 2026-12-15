@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-14T18:31:42.703Z",
+  "uppdaterad": "2026-12-15T11:28:37.583Z",
   "vecka": [
     "Potatisbullar med bacon",
     "Fiskpinnar med potatis/potatismos",
@@ -268,6 +268,10 @@
       {
         "id": "emxnlzz0wenoj",
         "text": "Äpplen"
+      },
+      {
+        "id": "emxombqolsqov",
+        "text": "Julkorv?"
       }
     ],
     "andrad": {},
