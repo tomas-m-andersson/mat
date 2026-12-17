@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-17T15:19:00.192Z",
+  "uppdaterad": "2026-12-17T15:19:05.001Z",
   "vecka": [
     "Potatisbullar med bacon",
     "Fiskpinnar med potatis/potatismos",
@@ -224,6 +224,10 @@
       {
         "id": "emxrpfp0i57c7",
         "text": "Färskost"
+      },
+      {
+        "id": "emxrpfshcjomy",
+        "text": "Smördeg"
       }
     ],
     "andrad": {},
