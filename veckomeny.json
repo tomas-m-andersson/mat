@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-17T15:19:29.478Z",
+  "uppdaterad": "2026-12-17T15:19:34.596Z",
   "vecka": [
     "Potatisbullar med bacon",
     "Fiskpinnar med potatis/potatismos",
@@ -244,6 +244,10 @@
       {
         "id": "emxrpgblenagk",
         "text": "Leverpastej"
+      },
+      {
+        "id": "emxrpgffhjwm5",
+        "text": "Senapssill"
       }
     ],
     "andrad": {},
