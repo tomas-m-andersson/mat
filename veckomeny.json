@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-17T15:19:39.611Z",
+  "uppdaterad": "2026-12-17T15:19:43.916Z",
   "vecka": [
     "Potatisbullar med bacon",
     "Fiskpinnar med potatis/potatismos",
@@ -252,6 +252,10 @@
       {
         "id": "emxrpgjb3qm86",
         "text": "Julmust"
+      },
+      {
+        "id": "emxrpgmgiq5rs",
+        "text": "Läsk"
       }
     ],
     "andrad": {},
