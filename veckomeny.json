@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-17T15:19:43.916Z",
+  "uppdaterad": "2026-12-17T17:15:17.663Z",
   "vecka": [
     "Potatisbullar med bacon",
     "Fiskpinnar med potatis/potatismos",
@@ -200,77 +200,32 @@
     ]
   },
   "inkop": {
-    "egna": [
-      {
-        "id": "emxrpev83q3z9",
-        "text": "Prinskorv"
-      },
-      {
-        "id": "emxrpf1bgau7g",
-        "text": "Rödbetssallad"
-      },
-      {
-        "id": "emxrpf7bw4xbt",
-        "text": "Julskinka"
-      },
-      {
-        "id": "emxrpfe9xyi74",
-        "text": "Rökta korvar"
-      },
-      {
-        "id": "emxrpfjfacy1y",
-        "text": "Gravad lax"
-      },
-      {
-        "id": "emxrpfp0i57c7",
-        "text": "Färskost"
-      },
-      {
-        "id": "emxrpfshcjomy",
-        "text": "Smördeg"
-      },
-      {
-        "id": "emxrpfwnkbykk",
-        "text": "Ost och kex"
-      },
-      {
-        "id": "emxrpg2w9s9f5",
-        "text": "Dill färsk"
-      },
-      {
-        "id": "emxrpg7povmy0",
-        "text": "Kalvsylta"
-      },
-      {
-        "id": "emxrpgblenagk",
-        "text": "Leverpastej"
-      },
-      {
-        "id": "emxrpgffhjwm5",
-        "text": "Senapssill"
-      },
-      {
-        "id": "emxrpgjb3qm86",
-        "text": "Julmust"
-      },
-      {
-        "id": "emxrpgmgiq5rs",
-        "text": "Läsk"
-      }
-    ],
+    "egna": [],
     "andrad": {},
     "borta": [
-      "v|crème fraiche",
+      "|1-2 pizzakit",
+      "|1-2 pkt bacon",
+      "m|bacon",
+      "m|blodpudding",
+      "m|falukorv",
+      "m|fiskpinnar",
+      "m|frysta ärtor",
+      "|gul lök",
       "m|köttfärs",
-      "v|matlagningsgrädde",
+      "|lingonsylt",
+      "m|makaroner",
       "v|mjölk",
-      "m|pasta",
+      "m|potatis",
+      "m|potatis eller pulvermos",
+      "m|potatisbullar",
+      "|remuladsås",
       "m|riven ost",
-      "m|smör",
+      "msk|smör",
       "m|strimlad skinka",
+      "v|ströbröd",
       "|sylt",
       "v|vetemjöl",
-      "v|vispgrädde",
+      "|vispgrädde",
       "|ägg"
     ],
     "ordning": []
