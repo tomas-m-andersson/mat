@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-17T15:18:21.489Z",
+  "uppdaterad": "2026-12-17T15:18:29.372Z",
   "vecka": [
     "Potatisbullar med bacon",
     "Fiskpinnar med potatis/potatismos",
@@ -204,6 +204,10 @@
       {
         "id": "emxrpev83q3z9",
         "text": "Prinskorv"
+      },
+      {
+        "id": "emxrpf1bgau7g",
+        "text": "Rödbetssallad"
       }
     ],
     "andrad": {},
