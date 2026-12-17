@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-17T15:18:15.645Z",
+  "uppdaterad": "2026-12-17T15:18:21.489Z",
   "vecka": [
     "Potatisbullar med bacon",
     "Fiskpinnar med potatis/potatismos",
@@ -200,7 +200,12 @@
     ]
   },
   "inkop": {
-    "egna": [],
+    "egna": [
+      {
+        "id": "emxrpev83q3z9",
+        "text": "Prinskorv"
+      }
+    ],
     "andrad": {},
     "borta": [
       "v|crème fraiche",
