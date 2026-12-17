@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-17T15:18:46.472Z",
+  "uppdaterad": "2026-12-17T15:18:52.823Z",
   "vecka": [
     "Potatisbullar med bacon",
     "Fiskpinnar med potatis/potatismos",
@@ -216,6 +216,10 @@
       {
         "id": "emxrpfe9xyi74",
         "text": "Rökta korvar"
+      },
+      {
+        "id": "emxrpfjfacy1y",
+        "text": "Gravad lax"
       }
     ],
     "andrad": {},
