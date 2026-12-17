@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-17T15:12:50.837Z",
+  "uppdaterad": "2026-12-17T15:18:15.645Z",
   "vecka": [
     "Potatisbullar med bacon",
     "Fiskpinnar med potatis/potatismos",
@@ -200,16 +200,7 @@
     ]
   },
   "inkop": {
-    "egna": [
-      {
-        "id": "emxm6eh6jxia4",
-        "text": "Alvedon barn"
-      },
-      {
-        "id": "emxombqolsqov",
-        "text": "Julkorv?"
-      }
-    ],
+    "egna": [],
     "andrad": {},
     "borta": [
       "v|crème fraiche",
