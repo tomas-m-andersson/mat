@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-17T17:15:17.663Z",
+  "uppdaterad": "2026-12-20T08:50:46.009Z",
   "vecka": [
     "Potatisbullar med bacon",
     "Fiskpinnar med potatis/potatismos",
@@ -200,7 +200,12 @@
     ]
   },
   "inkop": {
-    "egna": [],
+    "egna": [
+      {
+        "id": "emxvlvz5fu17u",
+        "text": "Baksmör"
+      }
+    ],
     "andrad": {},
     "borta": [
       "|1-2 pizzakit",
