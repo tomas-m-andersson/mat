@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-20T08:55:56.648Z",
+  "uppdaterad": "2026-12-21T07:47:58.026Z",
   "vecka": [
     "Potatisbullar med bacon",
     "Fiskpinnar med potatis/potatismos",
@@ -200,32 +200,7 @@
     ]
   },
   "inkop": {
-    "egna": [
-      {
-        "id": "emxvlvz5fu17u",
-        "text": "Baksmör"
-      },
-      {
-        "id": "emxvlw23p5v4u",
-        "text": "Smör"
-      },
-      {
-        "id": "emxvlw3mvk0ob",
-        "text": "Ost"
-      },
-      {
-        "id": "emxvlw5ihf29a",
-        "text": "Skinka"
-      },
-      {
-        "id": "emxvm2kl3usir",
-        "text": "Gurka"
-      },
-      {
-        "id": "emxvm2mvz4l8j",
-        "text": "Leverpastej"
-      }
-    ],
+    "egna": [],
     "andrad": {},
     "borta": [
       "|1-2 pizzakit",
