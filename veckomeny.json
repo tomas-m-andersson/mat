@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-21T12:23:39.207Z",
+  "uppdaterad": "2026-12-21T12:25:11.464Z",
   "vecka": [
     "Potatisbullar med bacon",
     "Fiskpinnar med potatis/potatismos",
@@ -216,6 +216,10 @@
       {
         "id": "emxx8xljmmst1",
         "text": "Mjölk"
+      },
+      {
+        "id": "emxx8zl3bvf8k",
+        "text": "Pulvermos"
       }
     ],
     "andrad": {},
