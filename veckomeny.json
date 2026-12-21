@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-21T07:48:05.003Z",
+  "uppdaterad": "2026-12-21T07:48:12.275Z",
   "vecka": [
     "Potatisbullar med bacon",
     "Fiskpinnar med potatis/potatismos",
@@ -204,6 +204,10 @@
       {
         "id": "emxwz37uyfg85",
         "text": "Kattmat - burk"
+      },
+      {
+        "id": "emxwz3dg85wbv",
+        "text": "Kattmat - påsar"
       }
     ],
     "andrad": {},
