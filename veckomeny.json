@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-22T16:53:46.437Z",
+  "uppdaterad": "2026-12-22T16:53:54.818Z",
   "vecka": [
     "Potatisbullar med bacon",
     "Fiskpinnar med potatis/potatismos",
@@ -204,6 +204,14 @@
       {
         "id": "emxyy0tyithbp",
         "text": "Majonnäs"
+      },
+      {
+        "id": "emxyy0zug6k95",
+        "text": "Crème fraiche"
+      },
+      {
+        "id": "emxyy132vobdv",
+        "text": "Kaviar"
       }
     ],
     "andrad": {},
