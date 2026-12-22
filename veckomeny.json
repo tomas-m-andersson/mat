@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-22T16:54:16.664Z",
+  "uppdaterad": "2026-12-22T17:08:59.538Z",
   "vecka": [
     "Potatisbullar med bacon",
     "Fiskpinnar med potatis/potatismos",
@@ -224,6 +224,10 @@
       {
         "id": "emxyy1h8vr5s5",
         "text": "Ketchup"
+      },
+      {
+        "id": "emxyykeftgie1",
+        "text": "Mjölk"
       }
     ],
     "andrad": {},
