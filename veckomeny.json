@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-22T16:54:11.820Z",
+  "uppdaterad": "2026-12-22T16:54:16.664Z",
   "vecka": [
     "Potatisbullar med bacon",
     "Fiskpinnar med potatis/potatismos",
@@ -220,6 +220,10 @@
       {
         "id": "emxyy1dihi05b",
         "text": "Kött och grillkrydda på påse"
+      },
+      {
+        "id": "emxyy1h8vr5s5",
+        "text": "Ketchup"
       }
     ],
     "andrad": {},
