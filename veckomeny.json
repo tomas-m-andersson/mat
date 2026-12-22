@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-22T16:53:54.818Z",
+  "uppdaterad": "2026-12-22T16:54:04.161Z",
   "vecka": [
     "Potatisbullar med bacon",
     "Fiskpinnar med potatis/potatismos",
@@ -212,6 +212,10 @@
       {
         "id": "emxyy132vobdv",
         "text": "Kaviar"
+      },
+      {
+        "id": "emxyy17lgh1cy",
+        "text": "Aromt på påse"
       }
     ],
     "andrad": {},
