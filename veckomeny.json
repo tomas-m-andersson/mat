@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-22T17:09:03.262Z",
+  "uppdaterad": "2026-12-23T11:18:26.037Z",
   "vecka": [
     "Potatisbullar med bacon",
     "Fiskpinnar med potatis/potatismos",
@@ -200,40 +200,7 @@
     ]
   },
   "inkop": {
-    "egna": [
-      {
-        "id": "emxyy0tyithbp",
-        "text": "Majonnäs"
-      },
-      {
-        "id": "emxyy0zug6k95",
-        "text": "Crème fraiche"
-      },
-      {
-        "id": "emxyy132vobdv",
-        "text": "Kaviar"
-      },
-      {
-        "id": "emxyy17lgh1cy",
-        "text": "Aromt på påse"
-      },
-      {
-        "id": "emxyy1dihi05b",
-        "text": "Kött och grillkrydda på påse"
-      },
-      {
-        "id": "emxyy1h8vr5s5",
-        "text": "Ketchup"
-      },
-      {
-        "id": "emxyykeftgie1",
-        "text": "Mjölk"
-      },
-      {
-        "id": "emxyykhkhtren",
-        "text": "Grötris"
-      }
-    ],
+    "egna": [],
     "andrad": {},
     "borta": [
       "|1-2 pizzakit",
