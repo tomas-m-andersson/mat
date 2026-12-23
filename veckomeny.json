@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-23T15:25:10.714Z",
+  "uppdaterad": "2026-12-23T15:25:15.551Z",
   "vecka": [
     "Potatisbullar med bacon",
     "Fiskpinnar med potatis/potatismos",
@@ -204,6 +204,14 @@
       {
         "id": "emy0aaqvlw83e",
         "text": "Kycklingburgargrejer"
+      },
+      {
+        "id": "emy0aau7llmuv",
+        "text": "Torrfoder"
+      },
+      {
+        "id": "emy0aavjjwuzm",
+        "text": "Snus"
       }
     ],
     "andrad": {},
