@@ -1291,6 +1291,38 @@ window.RECEPT_DATA = {
         "Stek fläsket i lite smör i stekpannan."
       ],
       "anteckning": "Servera raggmunken med fläsket och lingonsylt och keso"
+    },
+    {
+      "id": "b3fea8c2-b278-4134-87f2-eb334444d5b9",
+      "titel": "Gubbröra med matjessill",
+      "kategori": "Röror & såser",
+      "portioner": 4,
+      "tid": "",
+      "taggar": [
+        "jul"
+      ],
+      "favorit": false,
+      "ingredienser": [
+        "2ägg",
+        "1 förp matjessill (à 215 g)",
+        "1 dl crème fraiche",
+        "2 msk majonnäs",
+        "2 msk kaviar",
+        "4 medelstora kalla kokta potatisar",
+        "2 msk finskuren gräslök",
+        "2 msk finskuren dill",
+        "salt",
+        "svartpeppar"
+      ],
+      "steg": [
+        "Lägg äggen i kokande vatten och koka dem ca 10 minuter. Spola dem i kallt vatten.",
+        "Låt matjessillen rinna av.",
+        "Blanda crème fraiche, majonnäs och kaviar.",
+        "Skala och skär äggen i tärningar. Skala och skär potatisen i ca 1/2 x 1/2 cm stora tärningar. Skär matjesillen i små tärningar. Finhacka gräslök och dill.",
+        "Vänd ner ägg, potatis, sill och örter i kaviarröran. Smaksätt med salt och peppar.",
+        "Servera gärna på knäckebröd."
+      ],
+      "anteckning": ""
     }
   ],
   "tema": "dark",
