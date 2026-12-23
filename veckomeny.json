@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-23T11:18:26.037Z",
+  "uppdaterad": "2026-12-23T15:25:10.714Z",
   "vecka": [
     "Potatisbullar med bacon",
     "Fiskpinnar med potatis/potatismos",
@@ -200,7 +200,12 @@
     ]
   },
   "inkop": {
-    "egna": [],
+    "egna": [
+      {
+        "id": "emy0aaqvlw83e",
+        "text": "Kycklingburgargrejer"
+      }
+    ],
     "andrad": {},
     "borta": [
       "|1-2 pizzakit",
