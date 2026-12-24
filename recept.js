@@ -1309,6 +1309,8 @@ window.RECEPT_DATA = {
         "2 msk majonnäs",
         "2 msk kaviar",
         "4 medelstora kalla kokta potatisar",
+        "1/2 gul lök",
+        "1/2 röd lök",
         "2 msk finskuren gräslök",
         "2 msk finskuren dill",
         "salt",
