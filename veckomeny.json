@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-30T11:33:04.431Z",
+  "uppdaterad": "2026-12-30T11:33:13.254Z",
   "vecka": [
     "Potatisbullar med bacon",
     "Fiskpinnar med potatis/potatismos",
@@ -216,6 +216,10 @@
       {
         "id": "emya2382pr1z3",
         "text": "svartvinbärssaft"
+      },
+      {
+        "id": "emya23evmh3x6",
+        "text": "hela svartpepparkorn"
       }
     ],
     "andrad": {},
