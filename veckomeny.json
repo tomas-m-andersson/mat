@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-30T11:32:09.912Z",
+  "uppdaterad": "2026-12-30T11:32:26.378Z",
   "vecka": [
     "Potatisbullar med bacon",
     "Fiskpinnar med potatis/potatismos",
@@ -204,6 +204,10 @@
       {
         "id": "emya1va0ic8jq",
         "text": "morötter"
+      },
+      {
+        "id": "emya22epkr3yq",
+        "text": "palsternacka"
       }
     ],
     "andrad": {},
