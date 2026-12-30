@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-23T16:43:58.964Z",
+  "uppdaterad": "2026-12-30T11:32:09.912Z",
   "vecka": [
     "Potatisbullar med bacon",
     "Fiskpinnar med potatis/potatismos",
@@ -200,7 +200,12 @@
     ]
   },
   "inkop": {
-    "egna": [],
+    "egna": [
+      {
+        "id": "emya1va0ic8jq",
+        "text": "morötter"
+      }
+    ],
     "andrad": {},
     "borta": [
       "|1-2 pizzakit",
