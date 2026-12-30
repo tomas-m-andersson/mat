@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-30T11:33:17.915Z",
+  "uppdaterad": "2026-12-30T11:33:28.641Z",
   "vecka": [
     "Potatisbullar med bacon",
     "Fiskpinnar med potatis/potatismos",
@@ -224,6 +224,10 @@
       {
         "id": "emya23iay5eok",
         "text": "hela torkade enbär"
+      },
+      {
+        "id": "emya23qq2sqiv",
+        "text": "torkad timjan"
       }
     ],
     "andrad": {},
