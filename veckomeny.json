@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2026-12-30T11:33:28.641Z",
+  "uppdaterad": "2027-01-01T11:20:05.154Z",
   "vecka": [
     "Potatisbullar med bacon",
     "Fiskpinnar med potatis/potatismos",
@@ -200,36 +200,7 @@
     ]
   },
   "inkop": {
-    "egna": [
-      {
-        "id": "emya1va0ic8jq",
-        "text": "morötter"
-      },
-      {
-        "id": "emya22epkr3yq",
-        "text": "palsternacka"
-      },
-      {
-        "id": "emya2310qfvsh",
-        "text": "33 cl porteröl"
-      },
-      {
-        "id": "emya2382pr1z3",
-        "text": "svartvinbärssaft"
-      },
-      {
-        "id": "emya23evmh3x6",
-        "text": "hela svartpepparkorn"
-      },
-      {
-        "id": "emya23iay5eok",
-        "text": "hela torkade enbär"
-      },
-      {
-        "id": "emya23qq2sqiv",
-        "text": "torkad timjan"
-      }
-    ],
+    "egna": [],
     "andrad": {},
     "borta": [
       "|1-2 pizzakit",
