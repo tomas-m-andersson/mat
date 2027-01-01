@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "uppdaterad": "2027-01-01T11:20:05.154Z",
+  "uppdaterad": "2027-01-01T11:20:10.162Z",
   "vecka": [
     "Potatisbullar med bacon",
     "Fiskpinnar med potatis/potatismos",
@@ -200,7 +200,12 @@
     ]
   },
   "inkop": {
-    "egna": [],
+    "egna": [
+      {
+        "id": "emycwibxp3dsk",
+        "text": "Toapapper"
+      }
+    ],
     "andrad": {},
     "borta": [
       "|1-2 pizzakit",
